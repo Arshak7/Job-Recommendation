@@ -1,0 +1,10 @@
+streamlit
+pandas
+python-dotenv
+groq
+PyPDF2
+openpyxl
+requests
+google-auth
+google-auth-oauthlib
+google-api-python-client

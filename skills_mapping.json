@@ -1,0 +1,147 @@
+{
+    "skill_synonyms": {
+        "javascript": ["js", "ecmascript", "es6", "es2015"],
+        "python": ["py", "python3", "python2"],
+        "typescript": ["ts"],
+        "react": ["reactjs", "react.js", "react js"],
+        "angular": ["angularjs", "angular.js", "angular js"],
+        "vue": ["vuejs", "vue.js", "vue js"],
+        "node.js": ["nodejs", "node", "node js"],
+        "mongodb": ["mongo", "mongo db"],
+        "postgresql": ["postgres", "psql", "pgsql"],
+        "mysql": ["my sql"],
+        "sql server": ["mssql", "ms sql", "microsoft sql"],
+        "machine learning": ["ml", "machine-learning"],
+        "deep learning": ["dl", "deep-learning"],
+        "artificial intelligence": ["ai", "a.i."],
+        "natural language processing": ["nlp"],
+        "computer vision": ["cv", "image processing"],
+        "data science": ["ds", "data-science"],
+        "amazon web services": ["aws", "amazon cloud"],
+        "google cloud platform": ["gcp", "google cloud"],
+        "microsoft azure": ["azure", "ms azure"],
+        "docker": ["containerization", "containers"],
+        "kubernetes": ["k8s", "kube"],
+        "continuous integration": ["ci", "continuous-integration"],
+        "continuous deployment": ["cd", "continuous-deployment"],
+        "ci/cd": ["cicd", "ci-cd", "devops pipeline"],
+        "rest api": ["restful", "rest apis", "restful api"],
+        "graphql": ["graph ql"],
+        "html": ["html5", "hypertext markup language"],
+        "css": ["css3", "cascading style sheets"],
+        "sass": ["scss"],
+        "tailwind css": ["tailwind", "tailwindcss"],
+        "bootstrap": ["twitter bootstrap"],
+        "excel": ["ms excel", "microsoft excel", "spreadsheet"],
+        "powerpoint": ["ppt", "ms powerpoint"],
+        "power bi": ["powerbi", "power-bi"],
+        "tableau": ["tableau desktop"],
+        "tensorflow": ["tf"],
+        "pytorch": ["py torch"],
+        "scikit-learn": ["sklearn", "sci-kit learn"],
+        "pandas": ["pd"],
+        "numpy": ["np"],
+        "spring boot": ["springboot", "spring-boot"],
+        "django": ["django framework"],
+        "flask": ["flask framework"],
+        "fastapi": ["fast api", "fast-api"],
+        "selenium": ["selenium webdriver"],
+        "communication": ["communication skills", "verbal communication", "written communication"],
+        "problem solving": ["problem-solving", "analytical thinking", "critical thinking"],
+        "leadership": ["team leadership", "people management", "team management"],
+        "agile": ["agile methodology", "agile development"],
+        "scrum": ["scrum methodology", "scrum master"],
+        "git": ["github", "gitlab", "version control", "bitbucket"],
+        "linux": ["unix", "ubuntu", "centos", "redhat"],
+        "windows": ["windows server", "microsoft windows"],
+        "jira": ["atlassian jira"],
+        "confluence": ["atlassian confluence"]
+    },
+    "skill_categories": {
+        "programming_languages": ["python", "javascript", "java", "c++", "c", "go", "rust", "ruby", "php", "swift", "kotlin", "typescript", "scala", "r"],
+        "web_frontend": ["react", "angular", "vue", "html", "css", "sass", "tailwind css", "bootstrap", "jquery"],
+        "web_backend": ["node.js", "django", "flask", "fastapi", "spring boot", "express", "rails", "asp.net"],
+        "databases": ["sql", "mysql", "postgresql", "mongodb", "redis", "elasticsearch", "oracle", "sql server", "cassandra"],
+        "cloud_platforms": ["aws", "azure", "gcp", "heroku", "digitalocean"],
+        "devops": ["docker", "kubernetes", "jenkins", "terraform", "ansible", "ci/cd", "linux", "git"],
+        "data_science": ["machine learning", "deep learning", "tensorflow", "pytorch", "scikit-learn", "pandas", "numpy", "statistics"],
+        "analytics": ["sql", "excel", "tableau", "power bi", "google analytics", "looker"],
+        "mobile": ["android", "ios", "react native", "flutter", "swift", "kotlin"],
+        "soft_skills": ["communication", "problem solving", "leadership", "teamwork", "time management", "adaptability"]
+    },
+    "career_paths": {
+        "data_analyst": {
+            "next_roles": ["Senior Data Analyst", "Data Scientist", "Business Intelligence Manager", "Analytics Manager"],
+            "skills_to_learn": ["Python", "Machine Learning", "Statistics", "SQL Advanced", "Stakeholder Management"]
+        },
+        "data_scientist": {
+            "next_roles": ["Senior Data Scientist", "Lead Data Scientist", "ML Engineer", "AI Research Scientist", "Data Science Manager"],
+            "skills_to_learn": ["Deep Learning", "MLOps", "Cloud Deployment", "Leadership", "Research Skills"]
+        },
+        "software_developer": {
+            "next_roles": ["Senior Developer", "Tech Lead", "Software Architect", "Engineering Manager"],
+            "skills_to_learn": ["System Design", "Cloud", "Leadership", "Architecture Patterns", "Mentoring"]
+        },
+        "frontend_developer": {
+            "next_roles": ["Senior Frontend Developer", "Frontend Lead", "Full Stack Developer", "UI Architect"],
+            "skills_to_learn": ["Backend Technologies", "System Design", "Performance Optimization", "Team Leadership"]
+        },
+        "backend_developer": {
+            "next_roles": ["Senior Backend Developer", "Backend Lead", "Full Stack Developer", "Solutions Architect"],
+            "skills_to_learn": ["Frontend Basics", "Cloud Architecture", "Database Optimization", "System Design"]
+        },
+        "devops_engineer": {
+            "next_roles": ["Senior DevOps Engineer", "DevOps Lead", "Site Reliability Engineer", "Platform Engineer", "DevOps Manager"],
+            "skills_to_learn": ["Cloud Architecture", "Security", "Automation", "Leadership", "Cost Optimization"]
+        },
+        "qa_engineer": {
+            "next_roles": ["Senior QA Engineer", "QA Lead", "Test Architect", "QA Manager", "SDET"],
+            "skills_to_learn": ["Automation Frameworks", "Performance Testing", "Security Testing", "Leadership"]
+        },
+        "business_analyst": {
+            "next_roles": ["Senior Business Analyst", "Product Manager", "Program Manager", "Business Analysis Manager"],
+            "skills_to_learn": ["Product Management", "Technical Knowledge", "Leadership", "Strategic Thinking"]
+        }
+    },
+    "learning_resources": {
+        "python": [
+            {"name": "Python for Everybody (Coursera)", "url": "https://www.coursera.org/specializations/python", "type": "course"},
+            {"name": "Automate the Boring Stuff", "url": "https://automatetheboringstuff.com/", "type": "book"}
+        ],
+        "machine learning": [
+            {"name": "Machine Learning by Andrew Ng", "url": "https://www.coursera.org/learn/machine-learning", "type": "course"},
+            {"name": "Fast.ai Practical Deep Learning", "url": "https://www.fast.ai/", "type": "course"}
+        ],
+        "sql": [
+            {"name": "SQL for Data Science (Coursera)", "url": "https://www.coursera.org/learn/sql-for-data-science", "type": "course"},
+            {"name": "SQLZoo", "url": "https://sqlzoo.net/", "type": "practice"}
+        ],
+        "react": [
+            {"name": "React Official Tutorial", "url": "https://react.dev/learn", "type": "documentation"},
+            {"name": "Full Stack Open", "url": "https://fullstackopen.com/", "type": "course"}
+        ],
+        "aws": [
+            {"name": "AWS Cloud Practitioner", "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/", "type": "certification"},
+            {"name": "A Cloud Guru", "url": "https://acloudguru.com/", "type": "course"}
+        ],
+        "docker": [
+            {"name": "Docker Official Docs", "url": "https://docs.docker.com/get-started/", "type": "documentation"},
+            {"name": "Docker Mastery (Udemy)", "url": "https://www.udemy.com/course/docker-mastery/", "type": "course"}
+        ],
+        "kubernetes": [
+            {"name": "Kubernetes Official Tutorial", "url": "https://kubernetes.io/docs/tutorials/", "type": "documentation"},
+            {"name": "CKA Certification", "url": "https://www.cncf.io/certification/cka/", "type": "certification"}
+        ],
+        "system design": [
+            {"name": "System Design Primer", "url": "https://github.com/donnemartin/system-design-primer", "type": "resource"},
+            {"name": "Grokking System Design", "url": "https://www.educative.io/courses/grokking-the-system-design-interview", "type": "course"}
+        ],
+        "data structures": [
+            {"name": "LeetCode", "url": "https://leetcode.com/", "type": "practice"},
+            {"name": "NeetCode", "url": "https://neetcode.io/", "type": "practice"}
+        ],
+        "communication": [
+            {"name": "Business Communication (Coursera)", "url": "https://www.coursera.org/learn/wharton-communication", "type": "course"}
+        ]
+    }
+}

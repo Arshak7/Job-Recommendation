@@ -1,0 +1,60 @@
+{
+  "seekers": {
+    "arshakcms@gmail.com": {
+      "name": "Arshak",
+      "email": "arshakcms@gmail.com",
+      "role": "seeker",
+      "profile_pic": "",
+      "created_at": "2026-01-31T12:39:20.199706",
+      "last_login": "2026-01-31T12:39:20.199713",
+      "login_count": 1
+    },
+    "speakerbox007@gmail.com": {
+      "name": "Arshak",
+      "email": "speakerbox007@gmail.com",
+      "role": "seeker",
+      "profile_pic": "",
+      "created_at": "2026-01-31T12:43:55.076523",
+      "last_login": "2026-01-31T12:43:55.076533",
+      "login_count": 1
+    },
+    "arshakcms@mail.com": {
+      "name": "Arshak",
+      "email": "arshakcms@mail.com",
+      "role": "seeker",
+      "profile_pic": "",
+      "created_at": "2026-02-04T17:38:52.172982",
+      "last_login": "2026-02-04T17:38:52.173002",
+      "login_count": 1
+    },
+    "Afshanpn2005@gmail.com": {
+      "name": "Afshan ",
+      "email": "Afshanpn2005@gmail.com",
+      "role": "seeker",
+      "profile_pic": "",
+      "created_at": "2026-02-04T17:46:13.080360",
+      "last_login": "2026-02-04T17:46:13.080372",
+      "login_count": 1
+    }
+  },
+  "providers": {
+    "arshakcms@gmail.com": {
+      "name": "Arshak",
+      "email": "arshakcms@gmail.com",
+      "role": "provider",
+      "profile_pic": "",
+      "created_at": "2026-02-04T17:42:00.658978",
+      "last_login": "2026-02-04T17:42:00.658995",
+      "login_count": 1
+    },
+    "Afshanpn2005@gmail.com": {
+      "name": "Afshan",
+      "email": "Afshanpn2005@gmail.com",
+      "role": "provider",
+      "profile_pic": "",
+      "created_at": "2026-02-04T17:48:36.677938",
+      "last_login": "2026-02-04T17:48:36.677949",
+      "login_count": 1
+    }
+  }
+}
